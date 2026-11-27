@@ -8,12 +8,12 @@
 
 python3Packages.buildPythonApplication rec {
   pname = "documentledger";
-  version = "0.2.1";
+  version = "0.2.3";
   pyproject = true;
 
   src = fetchPypi {
     inherit pname version;
-    hash = "sha256-3ZHuV/tPF/hI7QMYjZoXwwi971n8JNmGsmNx4Ae3e5A=";
+    hash = "sha256-fpghrsa/RrwVtysd9jqBmhf62vim3YGzXxFxwBi5WQE=";
   };
 
   nativeBuildInputs = [

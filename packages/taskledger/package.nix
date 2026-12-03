@@ -8,14 +8,14 @@
 
 python3Packages.buildPythonApplication rec {
   pname = "taskledger";
-  version = "0.8.0";
+  version = "0.8.6";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "ledgerwerk";
     repo = "taskledger";
     rev = "v${version}";
-    hash = "sha256-zwK+2SChwuQAPlp0+ADePXGMABb7roGs/dLQxsEikIA=";
+    hash = "sha256-XZctCn0h3zLQ+CcQb3KBeveLnE/ps8INQzDPZ2ImKYw=";
   };
 
   nativeBuildInputs = [

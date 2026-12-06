@@ -8,14 +8,14 @@
 
 python3Packages.buildPythonApplication rec {
   pname = "releaseledger";
-  version = "0.4.12";
+  version = "0.5.0";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "ledgerwerk";
     repo = "releaseledger";
     rev = "v${version}";
-    hash = "sha256-q1ZKIxuxsUxFnqp8C6DPjcBBq75Xv8Pqewxs9XIq6nc=";
+    hash = "sha256-hkLLoyGzalZ1BLCqD1tCCMvDiZ/ScCNrTPPx2wlMhCc=";
   };
 
   SETUPTOOLS_SCM_PRETEND_VERSION = version;

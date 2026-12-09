@@ -125,6 +125,16 @@
 
 </details>
 <details>
+<summary><strong>verdictledger</strong> - File-backed, agent-oriented code review ledger</summary>
+
+- **Source**: source
+- **License**: Apache-2.0
+- **Homepage**: https://github.com/ledgerwerk/verdictledger
+- **Usage**: `nix run github:ledgerwerk/ledgerwerk.nix#verdictledger -- --help`
+- **Nix**: [packages/verdictledger/package.nix](packages/verdictledger/package.nix)
+
+</details>
+<details>
 <summary><strong>wikimason</strong> - Filesystem-backed CLI toolkit for building and maintaining an LLM wiki</summary>
 
 - **Source**: source

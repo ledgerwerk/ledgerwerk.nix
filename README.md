@@ -15,6 +15,16 @@
 
 </details>
 <details>
+<summary><strong>contractledger</strong> - Executable Python contracts and verification evidence for coding agents</summary>
+
+- **Source**: source
+- **License**: Apache-2.0
+- **Homepage**: https://github.com/ledgerwerk/contractledger
+- **Usage**: `nix run github:ledgerwerk/ledgerwerk.nix#contractledger -- --help`
+- **Nix**: [packages/contractledger/package.nix](packages/contractledger/package.nix)
+
+</details>
+<details>
 <summary><strong>documentledger</strong> - Documentation freshness ledger for coding-agent workflows</summary>
 
 - **Source**: source

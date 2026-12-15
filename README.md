@@ -55,6 +55,16 @@
 
 </details>
 <details>
+<summary><strong>ledgermigrate</strong> - Standalone migration engine and historical benchmark lab for Ledgerwerk tools</summary>
+
+- **Source**: source
+- **License**: Apache-2.0
+- **Homepage**: https://github.com/ledgerwerk/ledgermigrate
+- **Usage**: `nix run github:ledgerwerk/ledgerwerk.nix#ledgermigrate -- --help`
+- **Nix**: [packages/ledgermigrate/package.nix](packages/ledgermigrate/package.nix)
+
+</details>
+<details>
 <summary><strong>memoryledger</strong> - Auditable long-term project memory ledger and AGENTS.md renderer</summary>
 
 - **Source**: source

@@ -15,6 +15,16 @@
 
 </details>
 <details>
+<summary><strong>conceptledger</strong> - Source-aware concept refinement ledger for coding-agent workflows</summary>
+
+- **Source**: source
+- **License**: Apache-2.0
+- **Homepage**: https://github.com/ledgerwerk/conceptledger
+- **Usage**: `nix run github:ledgerwerk/ledgerwerk.nix#conceptledger -- --help`
+- **Nix**: [packages/conceptledger/package.nix](packages/conceptledger/package.nix)
+
+</details>
+<details>
 <summary><strong>contractledger</strong> - Executable Python contracts and verification evidence for coding agents</summary>
 
 - **Source**: source

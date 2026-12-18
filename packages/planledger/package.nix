@@ -8,12 +8,12 @@
 
 python3Packages.buildPythonApplication rec {
   pname = "planledger";
-  version = "0.4.0";
+  version = "0.4.1";
   pyproject = true;
 
   src = fetchurl {
-    url = "https://files.pythonhosted.org/packages/66/5e/49216f323098b9cfc20bd93cf4d0214470c5146108e00deaa38b5a6e424e/planledger-0.4.0.tar.gz";
-    hash = "sha256-1JugGM6GryijijGXInM0SpUVts8/l9dV6y/21dJUsZs=";
+    url = "https://files.pythonhosted.org/packages/4b/0a/5c19372440e14a213c4682d889f453c409c84cf01cfa83141ae9d5666271/planledger-0.4.1.tar.gz";
+    hash = "sha256-bw+cjmcmg+cTIO102xtr92gHarMpTGcsEXsVkbriB80=";
   };
 
   nativeBuildInputs = [

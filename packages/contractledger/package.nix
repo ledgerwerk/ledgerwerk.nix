@@ -7,12 +7,12 @@
 
 python3Packages.buildPythonApplication rec {
   pname = "contractledger";
-  version = "0.1.0";
+  version = "0.1.2";
   pyproject = true;
 
   src = fetchPypi {
     inherit pname version;
-    hash = "sha256-FggTQjYqB8qy2Bic+0mwfmfFfakD9sDVvgn5SaEd6dU=";
+    hash = "sha256-A4Sww/RKU4wzlfIJVCV5SKQ9eGUGTF44Kc9xSNWgG5Y=";
   };
 
   nativeBuildInputs = [

@@ -8,12 +8,12 @@
 
 python3Packages.buildPythonApplication rec {
   pname = "ledgermigrate";
-  version = "0.1.2";
+  version = "0.1.3";
   pyproject = true;
 
   src = fetchPypi {
     inherit pname version;
-    hash = "sha256-7BxocGfKBdNxf2sVdqbQ3oMCBwjm6BKuzruHdYpSBq0=";
+    hash = "sha256-eMHAmZcC9bUqpXz45nvOFZHMZ3dvCmhqyY6GUWbnY2o=";
   };
 
   nativeBuildInputs = [
